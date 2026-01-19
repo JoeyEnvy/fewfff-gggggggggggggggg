@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fewfff gggggggggggggggg - Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha384-8i6w/pub1J5R29jWk5l1f2bQ1QGg1m7gL8qVu1W4wG6y0dG4p1F1Z9sV3V5F4P7w" crossorigin="anonymous">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+        }
+        header, footer {
+            background-color: #1f1f1f;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1, footer p {
+            margin: 0;
+        }
+        nav a {
+            color: #ffffff;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff6347;
+        }
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .gallery-item {
+            background-color: #2b2b2b;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        .gallery-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .cta-button {
+            background-color: #ff6347;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #e5533c;
+        }
+        @media (max-width: 768px) {
+            header, footer {
+                padding: 15px;
+            }
+            .gallery-item {
+                padding: 15px;
+            }
+        }
+        @media (max-width: 480px) {
+            header, footer {
+                padding: 10px;
+            }
+            .gallery-item {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>fewfff gggggggggggggggg - Gallery</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="gallery-container">
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/500x300/?restaurant,interior" alt="Restaurant Interior">
+                <p>Our beautiful dining area, perfect for any occasion.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/500x300/?dish,plating" alt="Exquisite Dish">
+                <p>Exquisite dishes crafted with passion and precision.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/500x300/?bar,cocktail" alt="Cocktail Bar">
+                <p>Our cocktail bar offers a wide variety of drinks.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/500x300/?dining,event" alt="Dining Event">
+                <p>Special events hosted in our elegant dining space.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/500x300/?dessert,art" alt="Dessert Art">
+                <p>Our desserts are not just delicious, but also a visual treat.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://source.unsplash.com/500x300/?wine,collection" alt="Wine Collection">
+                <p>Explore our extensive collection of fine wines.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 fewfff gggggggggggggggg. All rights reserved.</p>
+    </footer>
+</body>
+</html>
